@@ -11,7 +11,8 @@ This page only hosts test builds for invited testers. The source code is not pub
 
 ## Install
 1. Open **[Releases → latest](https://github.com/rkogenesis/roundbook-app/releases/latest)** on your
-   Android phone or tablet and tap the `.apk` file under *Assets*.
+   Android phone or tablet and tap the file ending `arm64.apk` under *Assets*. If your phone
+   says it is not compatible, use the other `.apk`.
 2. When Android asks, allow your browser or file app to **install unknown apps** (only needed once).
 3. Open RoundBook, read the first screen, and turn on the **app lock** when it asks.
 
